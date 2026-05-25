@@ -25,7 +25,7 @@
 
 ## Modules Used
 
-- `critique_loops/inversion.md` — identifies failure modes for each option by asking what would make each choice go catastrophically wrong, before any upside is assessed
+- `frameworks/inversion.md` — identifies failure modes for each option by asking what would make each choice go catastrophically wrong, before any upside is assessed
 - `decision_models/risk_analysis.md` — produces a rapid Probability × Impact score for the single biggest risk per option, creating a comparable risk surface across all candidates
 - `decision_models/opportunity_assessment.md` — evaluates asymmetry and strategic fit for the top two options, ensuring upside potential is weighed alongside downside risk
 - `decision_models/prioritization_engine.md` — scores and ranks all options across four weighted dimensions to produce a defensible recommendation with an explicit rationale

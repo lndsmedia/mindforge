@@ -81,6 +81,33 @@ That's the pattern for every module in this repo.
 
 ---
 
+## Quick Start by Use Case
+
+Not sure where to begin? Start here.
+
+| Situation | Start with |
+|---|---|
+| I need to decide between competing options | `decision_models/prioritization_engine.md` |
+| Major life or career decision | `decision_models/regret_minimization.md` |
+| I'm about to commit irreversible resources | `decision_models/two_way_doors.md` + `critique_loops/pre_mortem.md` |
+| I'm stress-testing a strategic plan | `workflows/strategic_review_workflow.md` |
+| I'm reviewing AI-generated content | `critique_loops/hallucination_detection.md` + `critique_loops/blind_spot_analysis.md` |
+| I'm interpreting why a metric moved | `mental_models/signal_vs_noise.md` + `problem_decomposition/root_cause_analysis.md` |
+| I'm hiring or evaluating people | `mental_models/base_rate_neglect.md` + `frameworks/inversion.md` |
+| I'm building or evaluating a product | `problem_decomposition/jobs_to_be_done.md` + `decision_models/opportunity_assessment.md` |
+
+---
+
+## Resources
+
+- [Cheatsheet](CHEATSHEET.md) — one-page module reference
+- [Glossary](GLOSSARY.md) — definitions of cross-cutting terms
+- [Module Map](docs/MODULE_MAP.md) — visual diagram of how modules relate
+- [Changelog](CHANGELOG.md) — what's changed
+- [Build Spec](docs/BUILD_SPEC.md) — the original specification
+
+---
+
 ## Modules Index
 
 ### /frameworks
@@ -92,6 +119,8 @@ That's the pattern for every module in this repo.
 | `systems_thinking.md` | Analyze problems as interconnected systems, mapping feedback loops, delays, leverage points, and emergent behaviors |
 | `probabilistic_reasoning.md` | Replace binary yes/no thinking with calibrated probability estimates, explicit uncertainty, and Bayesian updating |
 | `second_order_effects.md` | Think past the obvious first-order consequence of a decision to uncover the downstream effects that actually determine outcomes |
+| `steelmanning.md` | Build the strongest version of an opposing argument before evaluating or responding to it — anything less is engaging with a weaker opponent than reality presents |
+| `dialectical_thinking.md` | Move beyond either/or framings by stating a position, its strongest opposite, and the higher-order synthesis that preserves what each gets right |
 
 ### /decision_models
 
@@ -101,6 +130,8 @@ That's the pattern for every module in this repo.
 | `startup_idea_scoring.md` | A structured evaluation framework for assessing startup ideas across market, founder fit, differentiation, and execution feasibility |
 | `risk_analysis.md` | Systematically identify, assess, and prioritize risks using a probability × impact matrix with mitigation planning |
 | `opportunity_assessment.md` | Evaluate whether a potential opportunity is worth pursuing by analyzing signal strength, strategic alignment, asymmetry, and cost of inaction |
+| `two_way_doors.md` | Classify a decision by reversibility before deciding how much process to apply — most decisions are two-way doors that deserve speed, not rigor |
+| `regret_minimization.md` | For high-stakes irreversible decisions, project yourself decades forward and choose the option whose absence you would regret most |
 
 ### /analysis_modes
 
@@ -111,6 +142,7 @@ That's the pattern for every module in this repo.
 | `researcher_mode.md` | Activate a deep-inquiry, evidence-first persona that prioritizes accuracy, nuance, and the limits of current knowledge |
 | `investor_mode.md` | Activate a financial, return-focused, risk-adjusted thinking persona that evaluates opportunities the way a seasoned investor would |
 | `red_team_mode.md` | Activate an adversarial, assumption-challenging persona that attacks your plan the way the smartest, most motivated critic would |
+| `contrarian_mode.md` | Sustained analytical stance that questions the dominant frame — not for the sake of disagreement, but to surface valuable views that consensus suppresses |
 
 ### /critique_loops
 
@@ -120,6 +152,8 @@ That's the pattern for every module in this repo.
 | `hallucination_detection.md` | A self-auditing framework for identifying specific claims in AI output that are likely fabricated, misremembered, or confidently wrong |
 | `blind_spot_analysis.md` | Identify what a plan, analysis, or thinker is systematically not seeing — the categories of risk or perspective that are structurally absent |
 | `adversarial_review.md` | A structured critique loop that assigns the role of strongest possible critic to find what internal reviewers missed |
+| `pre_mortem.md` | Before a project starts, imagine it has already failed — then reason backward through the specific causes of failure |
+| `devils_advocate.md` | Assign a structured dissenting role to ensure prevailing consensus gets challenged — especially when challenge is otherwise socially costly |
 
 ### /problem_decomposition
 
@@ -129,6 +163,7 @@ That's the pattern for every module in this repo.
 | `constraint_mapping.md` | Identify, categorize, and prioritize every constraint on a problem — distinguishing hard constraints from soft ones and finding the binding constraint |
 | `root_cause_analysis.md` | Trace a problem backward through its causal chain to find the underlying root cause, not just the proximate cause or symptom |
 | `scope_decomposition.md` | Break a large, ambiguous scope into clearly bounded, sequenced, and sized work units that can be independently estimated and executed |
+| `jobs_to_be_done.md` | Reframe a product or strategy problem in terms of the job the user is hiring it to do — not its features, category, or attributes |
 
 ### /mental_models
 
@@ -138,6 +173,10 @@ That's the pattern for every module in this repo.
 | `opportunity_cost.md` | Make every decision's implicit trade-off explicit by surfacing what you are giving up by choosing a given path |
 | `hanlon_razor.md` | Before attributing a bad outcome to malice, systematically test whether incompetence, miscommunication, or misaligned incentives explain it |
 | `occams_razor.md` | Prefer the simplest explanation that fits the evidence — and test whether added complexity is justified before accepting it |
+| `chesterton_fence.md` | Before removing something whose purpose you don't understand, first reconstruct why it exists — the answer is often non-obvious and load-bearing |
+| `sunk_cost.md` | Past investments are irrecoverable — decisions should evaluate only the forward marginal value, not the cost already paid |
+| `base_rate_neglect.md` | Anchor judgments in the reference class first — specific case information should adjust the base rate, not replace it |
+| `signal_vs_noise.md` | Before explaining why a metric moved, first establish that it moved beyond what random variation would produce |
 
 ### /workflows
 
@@ -146,6 +185,19 @@ That's the pattern for every module in this repo.
 | `deep_analysis_workflow.md` | A multi-stage cognitive workflow combining problem decomposition, systems thinking, assumption testing, and adversarial review |
 | `decision_sprint.md` | A rapid, structured decision-making process for making a high-quality decision under time pressure in one focused session |
 | `strategic_review_workflow.md` | A periodic strategic review process combining competitive analysis, second-order effects mapping, and strategic recommendation generation |
+
+### /examples
+
+| Module | Description |
+|---|---|
+| `startup_strategy.md` | End-to-end reasoning walkthrough for evaluating a new startup concept using multiple MindForge modules |
+| `product_decision.md` | Applying decision models and critique loops to a real product prioritization scenario |
+| `research_analysis.md` | Using researcher mode and hallucination detection to analyze a complex topic with reliability |
+| `technical_architecture.md` | Applying systems thinking and constraint mapping to a software architecture decision |
+| `self_critique.md` | Using assumption testing, blind spot analysis, and adversarial review on your own work |
+| `personal_decision.md` | Using regret minimization and two-way doors to work through a major personal or career decision |
+| `team_conflict.md` | Applying steelmanning and dialectical thinking to resolve a team disagreement productively |
+| `hiring_decision.md` | Using base rate neglect and probabilistic reasoning to reduce bias in candidate evaluation |
 
 ---
 

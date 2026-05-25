@@ -117,5 +117,5 @@ Desired outcome: Launch a successful developer tool that reaches 1,000 active we
 ## Compatible Modules
 
 - `frameworks/first_principles.md` — use first principles to rebuild the plan after inversion exposes which assumptions are load-bearing failure risks
-- `frameworks/opportunity_assessment.md` — the natural forward-planning counterpart; run inversion after scoring an opportunity to pressure-test the upside case
-- `prompts/premortem.md` — a narrative-form complement that imagines the failure as already having happened, generating failure modes through storytelling rather than enumeration
+- `decision_models/opportunity_assessment.md` — the natural forward-planning counterpart; run inversion after scoring an opportunity to pressure-test the upside case
+- `critique_loops/pre_mortem.md` — a narrative-form complement that imagines the failure as already having happened, generating failure modes through storytelling rather than enumeration

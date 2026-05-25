@@ -136,6 +136,6 @@ Severity rating: [1–10] — how exposed is this artifact to adversarial attack
 ## Compatible Modules
 
 - `critique_loops/blind_spot_analysis.md` — adversarial review attacks what is present; blind spot analysis finds what is absent; run both sequentially for full pre-ship coverage
-- `reasoning/steel_man.md` — section 4 of the adversarial review requires a steel-man; use the steel_man module to develop it fully before folding it back in
+- `frameworks/steelmanning.md` — section 4 of the adversarial review requires a steel-man; use the steel_man module to develop it fully before folding it back in
 - `critique_loops/assumption_testing.md` — adversarial review often surfaces load-bearing assumptions; assumption testing provides a structured method to evaluate their robustness
-- `planning/pre_mortem.md` — pre-mortem is forward-looking failure modeling; adversarial review is present-state artifact hardening; together they cover strategic and execution risk
+- `critique_loops/pre_mortem.md` — pre-mortem is forward-looking failure modeling; adversarial review is present-state artifact hardening; together they cover strategic and execution risk

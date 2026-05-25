@@ -126,6 +126,6 @@ Be specific. Generic effects (e.g., "could affect morale") are insufficient — 
 ## Compatible Modules
 
 - `frameworks/systems_thinking.md` — Provides the structural loop and leverage-point map that second-order chains operate within; use together when the decision affects a system with known feedback dynamics
-- `decision_models/inversion.md` — Approaches the same decision space from the failure direction; use in parallel to cross-check that the most dangerous second-order effect has not been missed
+- `frameworks/inversion.md` — Approaches the same decision space from the failure direction; use in parallel to cross-check that the most dangerous second-order effect has not been missed
 - `frameworks/probabilistic_reasoning.md` — Assigns calibrated likelihood to each identified second/third-order effect, enabling prioritization by expected impact rather than narrative salience
-- `decision_models/pre_mortem.md` — Extends the most dangerous second-order effect into a full failure narrative; use when stakeholder buy-in requires a concrete story rather than an effects map
+- `critique_loops/pre_mortem.md` — Extends the most dangerous second-order effect into a full failure narrative; use when stakeholder buy-in requires a concrete story rather than an effects map

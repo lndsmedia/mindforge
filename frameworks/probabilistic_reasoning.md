@@ -123,5 +123,5 @@ Do not use phrases like "it depends" without quantifying the dependency. Commit 
 
 - `frameworks/second_order_effects.md` — Use to stress-test the downstream consequences of whichever outcome the probability estimate flags as most likely
 - `frameworks/systems_thinking.md` — Provides structural context that improves base rate selection and evidence weighting in complex organizational decisions
-- `decision_models/pre_mortem.md` — Pairs directly: probabilistic reasoning quantifies the risk; pre-mortem narrates what the failure mode would look like if the low-probability bad outcome materialized
+- `critique_loops/pre_mortem.md` — Pairs directly: probabilistic reasoning quantifies the risk; pre-mortem narrates what the failure mode would look like if the low-probability bad outcome materialized
 - `decision_models/opportunity_assessment.md` — Use together when the probability estimate feeds into a go/no-go decision requiring upside/downside asymmetry analysis

@@ -118,5 +118,5 @@ Output as a structured analysis, not a list of tips.
 
 - `frameworks/second_order_effects.md` — Extends systems analysis into explicit effect chains; use after mapping loops to trace specific causal sequences forward in time
 - `frameworks/probabilistic_reasoning.md` — Adds calibrated uncertainty to leverage point selection when multiple intervention sites exist
-- `decision_models/inversion.md` — Complements structural diagnosis by mapping failure modes; pair when the system analysis surfaces risk-laden leverage points
-- `mental_models/first_principles.md` — Use to decompose system elements that appear monolithic before attempting to map their relationships
+- `frameworks/inversion.md` — Complements structural diagnosis by mapping failure modes; pair when the system analysis surfaces risk-laden leverage points
+- `frameworks/first_principles.md` — Use to decompose system elements that appear monolithic before attempting to map their relationships

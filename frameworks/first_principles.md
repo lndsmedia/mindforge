@@ -112,5 +112,5 @@ Problem or belief to examine: We need a mobile app because our competitors have 
 ## Compatible Modules
 
 - `frameworks/inversion.md` — pairs naturally as a second pass: after re-deriving first principles, inversion stress-tests the resulting plan for failure modes
-- `frameworks/opportunity_assessment.md` — use first principles to validate the foundational assumptions of an opportunity before scoring it
-- `prompts/assumption_audit.md` — a lighter-weight complement for rapidly surfacing hidden assumptions without full ground-up re-derivation
+- `decision_models/opportunity_assessment.md` — use first principles to validate the foundational assumptions of an opportunity before scoring it
+- `critique_loops/assumption_testing.md` — a lighter-weight complement for rapidly surfacing hidden assumptions without full ground-up re-derivation

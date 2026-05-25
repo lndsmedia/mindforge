@@ -27,9 +27,9 @@
 
 - `problem_decomposition/issue_tree.md` — decomposes the problem into a MECE tree of sub-questions to structure the entire analysis
 - `frameworks/systems_thinking.md` — maps structural dynamics, feedback loops, and leverage points within the problem's environment
-- `decision_models/probabilistic_reasoning.md` — assigns calibrated probability estimates to the major uncertainties surfaced in earlier stages
-- `analysis_modes/assumption_testing.md` — surfaces explicit, implicit, and meta-assumptions and flags those that are unverified and load-bearing
-- `analysis_modes/blind_spot_analysis.md` — checks completeness by identifying perspective, timeframe, and domain gaps in the analysis
+- `frameworks/probabilistic_reasoning.md` — assigns calibrated probability estimates to the major uncertainties surfaced in earlier stages
+- `critique_loops/assumption_testing.md` — surfaces explicit, implicit, and meta-assumptions and flags those that are unverified and load-bearing
+- `critique_loops/blind_spot_analysis.md` — checks completeness by identifying perspective, timeframe, and domain gaps in the analysis
 - `critique_loops/adversarial_review.md` — stress-tests the full output as a motivated critic before conclusions are finalized
 
 ---

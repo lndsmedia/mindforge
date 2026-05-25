@@ -27,7 +27,7 @@
 
 - `analysis_modes/strategist_mode.md` — evaluates current positioning, competitive dynamics, and compounding advantages as a strategic practitioner, not an outside observer
 - `frameworks/second_order_effects.md` — maps the second and third-order consequences of continuing on the current strategic path, surfacing non-obvious downstream risks and opportunities
-- `critique_loops/inversion.md` — identifies the failure modes that would guarantee strategic failure over the review horizon, ranked by likelihood × severity
+- `frameworks/inversion.md` — identifies the failure modes that would guarantee strategic failure over the review horizon, ranked by likelihood × severity
 - `analysis_modes/red_team_mode.md` — attacks the current strategy as a motivated adversary to identify what competitors could exploit and what the strategy's structural vulnerabilities are
 - `decision_models/opportunity_assessment.md` — scans for the highest-value strategic opportunities available right now that are not being fully pursued, assessed for asymmetry and strategic fit
 
@@ -129,4 +129,4 @@ Output: a strategic review document, not a list of observations.
 
 - `workflows/deep_analysis_workflow.md` — run before the strategic review when one of the strategic challenges identified in the context is complex enough to warrant its own full analytical treatment before being fed into Stage 1
 - `workflows/decision_sprint.md` — run after the strategic review to make a time-boxed decision on which of the Stage 6 recommended moves to prioritize first, when the recommendations reveal a genuine trade-off
-- `analysis_modes/assumption_testing.md` — pair as a follow-up after Stage 6 to audit the key assumptions embedded in each of the three strategic recommendations before presenting to leadership or investors
+- `critique_loops/assumption_testing.md` — pair as a follow-up after Stage 6 to audit the key assumptions embedded in each of the three strategic recommendations before presenting to leadership or investors

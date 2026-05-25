@@ -133,5 +133,5 @@ Output: A prioritized list of blind spots, each with a one-sentence description 
 
 - `critique_loops/adversarial_review.md` — adversarial review attacks what's present; blind spot analysis finds what's absent; run both for full coverage
 - `critique_loops/assumption_testing.md` — once assumption gaps are identified, use assumption testing to evaluate their validity and sensitivity
-- `reasoning/steel_man.md` — after identifying perspective gaps, steel-manning missing stakeholder views generates substantive content to fill them
-- `planning/pre_mortem.md` — pre-mortem and blind spot analysis are complementary; pre-mortem projects forward failures while blind spot analysis audits current completeness
+- `frameworks/steelmanning.md` — after identifying perspective gaps, steel-manning missing stakeholder views generates substantive content to fill them
+- `critique_loops/pre_mortem.md` — pre-mortem and blind spot analysis are complementary; pre-mortem projects forward failures while blind spot analysis audits current completeness
